@@ -12,7 +12,6 @@ Converts a bool value to negated bool value
 
 **C#**<br />
 ``` C#
-[ValueConversionAttribute(typeof(bool), typeof(bool))]
 public class NegateConverter : IValueConverter
 ```
 

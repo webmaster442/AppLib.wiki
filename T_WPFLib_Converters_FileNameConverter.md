@@ -12,7 +12,6 @@ Converts a full path name to a file name. Internally calls System.IO.Path.GetFil
 
 **C#**<br />
 ``` C#
-[ValueConversionAttribute(typeof(long), typeof(string))]
 public class FileNameConverter : IValueConverter
 ```
 

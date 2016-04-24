@@ -1,4 +1,9 @@
-# WPFLib Namespaces
+# WPFLib Namespace
+ 
 
-## Namespaces
-&nbsp;<table><tr><th>Namespace</th><th>Description</th></tr><tr><td><a href="N_WPFLib_Controls">WPFLib.Controls</a></td><td></td></tr><tr><td><a href="N_WPFLib_Converters">WPFLib.Converters</a></td><td></td></tr><tr><td><a href="N_WPFLib_Dialogs">WPFLib.Dialogs</a></td><td></td></tr><tr><td><a href="N_WPFLib_Extensions">WPFLib.Extensions</a></td><td></td></tr></table>&nbsp;
+\[Missing <summary> documentation for "N:WPFLib"\]
+
+
+## Classes
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_WPFLib_ScreenHelper">ScreenHelper</a></td><td>
+A small, screen size helper class</td></tr></table>&nbsp;

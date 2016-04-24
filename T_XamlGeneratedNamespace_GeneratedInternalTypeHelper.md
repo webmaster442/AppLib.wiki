@@ -12,7 +12,6 @@ GeneratedInternalTypeHelper
 
 **C#**<br />
 ``` C#
-[EditorBrowsableAttribute(EditorBrowsableState.Never)]
 public sealed class GeneratedInternalTypeHelper : InternalTypeHelper
 ```
 

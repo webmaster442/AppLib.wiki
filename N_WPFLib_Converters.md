@@ -1,4 +1,8 @@
 # WPFLib.Converters Namespace
+ 
+
+\[Missing <summary> documentation for "N:WPFLib.Converters"\]
+
 
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_WPFLib_Converters_FileNameConverter">FileNameConverter</a></td><td>
