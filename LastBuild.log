@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.10.10.0" projectFile="X:\GIT\wpflib\Documentation-wpflib.shfbproj" started="2016. 07. 30. 13:18:51">
+<buildStep step="Initializing">
+Finding tools...
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
+Locating components in the following folder(s):
+    X:\GIT\wpflib
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins\
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
+Framework reflection data location: C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework
+Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: X:\GIT\wpflib\bin\Debug\WPFLib.dll
+    Found assembly &#39;X:\GIT\wpflib\bin\Debug\WPFLib.dll&#39;
+Source: X:\GIT\wpflib\bin\Debug\WPFLib.xml
+
+Copying XML comments files
+    X:\GIT\wpflib\bin\Debug\WPFLib.XML -&gt; X:\GIT\wpflib\Github-Wiki\Working\WPFLib.XML
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, angol (USA-beli))...
+    Last step completed in 00:00:00,0156
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
+A buildk‚szˇt‚s megkezdve: 2016. 07. 30. 13:18:52.
+Projekt: &quot;X:\GIT\wpflib\Github-Wiki\Working\GenerateRefInfo.proj&quot;, csom˘pont: 1 (alap‚rtelmezett c‚lok)
+A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
+PrepareForBuild:
+  K”nyvt&#160;r l‚trehoz&#160;sa: &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  MRefBuilder (v2015.10.10.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Loaded 1 assemblies for reflection and 1 dependency assemblies.
+  Wrote information on 8 namespaces, 23 types, and 99 members
+  F&#160;jl m&#160;sol&#160;sa, forr&#160;s: &quot;reflection.org&quot;, c‚l: &quot;reflection.all&quot;.
+  XslTransform (v2015.10.10.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddXamlSyntaxData.xsl&#39;.
+A projekt (&quot;X:\GIT\wpflib\Github-Wiki\Working\GenerateRefInfo.proj&quot;) l‚trehoz&#160;sa befejez‹d”tt (alap‚rtelmezett c‚lok).
+
+A buildk‚szˇt‚s sikerlt.
+
+Eltelt id‹: 00:00:01.64
+    Last step completed in 00:00:02,0247
+</buildStep>
+<buildStep step="TransformReflectionInfo">
+Transforming reflection output...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - TransformManifest.proj]
+A buildk‚szˇt‚s megkezdve: 2016. 07. 30. 13:18:54.
+Projekt: &quot;X:\GIT\wpflib\Github-Wiki\Working\TransformManifest.proj&quot;, csom˘pont: 1 (alap‚rtelmezett c‚lok)
+A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
+TransformManifest:
+  XslTransform (v2015.10.10.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
+  F&#160;jl m&#160;sol&#160;sa, forr&#160;s: &quot;reflection.xml&quot;, c‚l: &quot;reflection.nofilenames&quot;.
+  XslTransform (v2015.10.10.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
+    Unique name M_WPFLib_Extensions_DependencyObjectExtensions_FindChild__1_1 generated for M:WPFLib.Extensions.DependencyObjectExtensions.FindChild``1(System.Windows.DependencyObject,System.String)
+    Unique name M_WPFLib_Extensions_RandomExtensions_NextItemOrDefault__1_1 generated for M:WPFLib.Extensions.RandomExtensions.NextItemOrDefault``1(System.Random,System.Collections.Generic.IList{``0},System.Int32,System.Int32,``0)
+  XslTransform (v2015.10.10.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
+A projekt (&quot;X:\GIT\wpflib\Github-Wiki\Working\TransformManifest.proj&quot;) l‚trehoz&#160;sa befejez‹d”tt (alap‚rtelmezett c‚lok).
+
+A buildk‚szˇt‚s sikerlt.
+
+Eltelt id‹: 00:00:01.17
+    Last step completed in 00:00:01,5323
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
+A buildk‚szˇt‚s megkezdve: 2016. 07. 30. 13:18:56.
+Projekt: &quot;X:\GIT\wpflib\Github-Wiki\Working\GenerateIntermediateTOC.proj&quot;, csom˘pont: 1 (alap‚rtelmezett c‚lok)
+A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
+GenerateIntermediateTOC:
+  XslTransform (v2015.10.10.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
+A projekt (&quot;X:\GIT\wpflib\Github-Wiki\Working\GenerateIntermediateTOC.proj&quot;) l‚trehoz&#160;sa befejez‹d”tt (alap‚rtelmezett c‚lok).
+
+A buildk‚szˇt‚s sikerlt.
+
+Eltelt id‹: 00:00:00.73
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:01,1019
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    sandcastle.config
+    Last step completed in 00:00:00,1159
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+X:\GIT\wpflib\Github-Wiki\Working\sandcastle.config
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="BuildReferenceTopics">
+Building reference help topics...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - BuildReferenceTopics.proj]
+A buildk‚szˇt‚s megkezdve: 2016. 07. 30. 13:18:57.
+Projekt: &quot;X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj&quot;, csom˘pont: 1 (alap‚rtelmezett c‚lok)
+A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
+BuildReferenceTopics:
+  BuildAssembler (v2015.10.10.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Loading configuration...
+BuildAssembler : warning : CopyFromIndexComponent: Entries for the key &#39;N:XamlGeneratedNamespace&#39; occur in both &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework\XamlGeneratedNamespace.xml&#39; and &#39;X:\GIT\wpflib\Github-Wiki\Working\reflection.xml&#39;. The last entry will be used. [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : CopyFromIndexComponent: Entries for the key &#39;T:XamlGeneratedNamespace.GeneratedInternalTypeHelper&#39; occur in both &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework\XamlGeneratedNamespace.xml&#39; and &#39;X:\GIT\wpflib\Github-Wiki\Working\reflection.xml&#39;. The last entry will be used. [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : CopyFromIndexComponent: Entries for the key &#39;M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.#ctor&#39; occur in both &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework\XamlGeneratedNamespace.xml&#39; and &#39;X:\GIT\wpflib\Github-Wiki\Working\reflection.xml&#39;. The last entry will be used. [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+  Processing topics...
+BuildAssembler : warning : ShowMissingComponent: [P:WPFLib.Attached.Kinetic.Friction] Missing &lt;summary&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.GetFriction(System.Windows.DependencyObject)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.GetFriction(System.Windows.DependencyObject)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.GetHandleKineticScrolling(System.Windows.DependencyObject)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.GetHandleKineticScrolling(System.Windows.DependencyObject)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:WPFLib.Attached.Kinetic.HandleKineticScrolling] Missing &lt;summary&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.SetFriction(System.Windows.DependencyObject,System.Double)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.SetFriction(System.Windows.DependencyObject,System.Double)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.SetHandleKineticScrolling(System.Windows.DependencyObject,System.Boolean)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.SetHandleKineticScrolling(System.Windows.DependencyObject,System.Boolean)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:WPFLib.Attached.ListBoxSelector.Enabled] Missing &lt;summary&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Controls.EditableSlider.SetValue(System.Double)] Missing &lt;param name=&quot;val&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Dialogs.ErrorDialog.Show(System.Exception)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Extensions.DoubleExtensions.EqualsWithTolerance(System.Double,System.Double,System.Double)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Extensions.RandomExtensions.NextDate(System.Random,System.Nullable{System.DateTime},System.Nullable{System.DateTime})] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Extensions.RandomExtensions.NextDateTime(System.Random,System.Nullable{System.DateTime},System.Nullable{System.DateTime})] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Extensions.RandomExtensions.NextLong(System.Random,System.Int64,System.Int64)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
+  Processed 172 topic(s)
+  20 warning(s)
+  CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 11 of 15.
+  CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
+A projekt (&quot;X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj&quot;) l‚trehoz&#160;sa befejez‹d”tt (alap‚rtelmezett c‚lok).
+
+A buildk‚szˇt‚s sikerlt.
+
+Eltelt id‹: 00:00:15.37
+    Last step completed in 00:00:15,9443
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertCaution.png -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\AlertCaution.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertNote.png -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\AlertNote.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\AlertSecurity.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CFW.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\CFW.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CodeExample.png -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\CodeExample.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privclass.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privdelegate.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privenumeration.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privevent.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privextension.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privfield.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privinterface.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privmethod.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privproperty.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privstructure.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protclass.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protdelegate.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protenumeration.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protevent.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protextension.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protfield.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protinterface.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protmethod.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protoperator.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protoperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protproperty.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protstructure.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubclass.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubevent.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubextension.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubfield.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubinterface.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubmethod.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\puboperator.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\puboperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubproperty.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubstructure.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\slMobile.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\slMobile.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\static.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\xna.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\_Footer.md
+    Last step completed in 00:00:00,0688
+</buildStep>
+<buildStep step="GenerateHelpFormatTableOfContents">
+Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="GenerateHelpProject">
+Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="CompilingHelpFile">
+Generating markdown content...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateMarkdownContent.proj]
+A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
+  Finished generating 172 topics
+  Copying content to output folder...
+  Finished copying 215 files
+    Last step completed in 00:00:01,2709
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00,1156
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 2016. 07. 30. 13:19:14.  Total time: 00:00:22,8897
+
+</buildStep>
+</shfbBuild>

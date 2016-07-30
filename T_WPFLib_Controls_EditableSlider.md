@@ -53,7 +53,9 @@ Value property</td></tr></table>&nbsp;
 <a href="#editableslider-class">Back to Top</a>
 
 ## Extension Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_WPFLib_Extensions_DependencyObjectExtensions_FindChild__1">FindChild(T)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_WPFLib_Extensions_DependencyObjectExtensions_FindChild__1">FindChild(T)()</a></td><td>Overloaded.  
+Finds the nearest child of the specified type, or null if one wasn't found.
+ (Defined by <a href="T_WPFLib_Extensions_DependencyObjectExtensions">DependencyObjectExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_WPFLib_Extensions_DependencyObjectExtensions_FindChild__1_1">FindChild(T)(String)</a></td><td>Overloaded.  
 Find a Child of a specified type in a container
  (Defined by <a href="T_WPFLib_Extensions_DependencyObjectExtensions">DependencyObjectExtensions</a>.)</td></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_WPFLib_Extensions_DependencyObjectExtensions_FindChildren__1">FindChildren(T)</a></td><td>
 Finds all children of a specified type in a container
