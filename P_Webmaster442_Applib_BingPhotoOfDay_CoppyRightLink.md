@@ -1,0 +1,23 @@
+# BingPhotoOfDay.CoppyRightLink Property 
+ 
+
+CoppyRightLink
+
+**Namespace:**&nbsp;<a href="N_Webmaster442_Applib">Webmaster442.Applib</a><br />**Assembly:**&nbsp;Webmaster442.Applib2.Wpf (in Webmaster442.Applib2.Wpf.dll) Version: 2.0.0.0 (2.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static string CoppyRightLink { get; }
+```
+
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Webmaster442_Applib_BingPhotoOfDay">BingPhotoOfDay Class</a><br /><a href="N_Webmaster442_Applib">Webmaster442.Applib Namespace</a><br />

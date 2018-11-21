@@ -1,0 +1,25 @@
+# DelegateCommand(*T*) Constructor (Action(*T*))
+ 
+
+Creates a new Instance of DelegateCommand
+
+**Namespace:**&nbsp;<a href="N_Webmaster442_Applib_Commands">Webmaster442.Applib.Commands</a><br />**Assembly:**&nbsp;Webmaster442.Applib2.MVVM (in Webmaster442.Applib2.MVVM.dll) Version: 2.0.0.0 (2.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public DelegateCommand(
+	Action<T> action
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>action</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(<a href="T_Webmaster442_Applib_Commands_DelegateCommand_1">*T*</a>)<br />Acton to do</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Webmaster442_Applib_Commands_DelegateCommand_1">DelegateCommand(T) Class</a><br /><a href="Overload_Webmaster442_Applib_Commands_DelegateCommand_1__ctor">DelegateCommand(T) Overload</a><br /><a href="N_Webmaster442_Applib_Commands">Webmaster442.Applib.Commands Namespace</a><br />

@@ -1,93 +1,141 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.10.10.0" projectFile="X:\GIT\wpflib\Documentation-wpflib.shfbproj" started="2016. 07. 30. 13:18:51">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2018.5.14.0" projectFile="E:\GIT\applib\Documentation\Documentation.shfbproj" started="2018. 11. 21. 21:21:27">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
 Locating components in the following folder(s):
-    X:\GIT\wpflib
+    E:\GIT\applib\Documentation
     C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins\
     C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
-Framework reflection data location: C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework
+Using framework reflection data for &#39;.NET Framework 4.7&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
 Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
 -------------------------------
 Clearing any prior web/markdown output...
+    Ignoring read-only/hidden file E:\GIT\applib\AppLib.wiki\.git
 </buildStep>
 <buildStep step="ValidatingDocumentationSources">
 Validating and copying documentation source information
-Source: X:\GIT\wpflib\bin\Debug\WPFLib.dll
-    Found assembly &#39;X:\GIT\wpflib\bin\Debug\WPFLib.dll&#39;
-Source: X:\GIT\wpflib\bin\Debug\WPFLib.xml
+Source: E:\GIT\applib\Webmaster442.Applib2.Common\Webmaster442.Applib2.Common.csproj
+    Found project &#39;E:\GIT\applib\Webmaster442.Applib2.Common\Webmaster442.Applib2.Common.csproj&#39;
+Source: E:\GIT\applib\Webmaster442.Applib2.MVVM\Webmaster442.Applib2.MVVM.csproj
+    Found project &#39;E:\GIT\applib\Webmaster442.Applib2.MVVM\Webmaster442.Applib2.MVVM.csproj&#39;
+Source: E:\GIT\applib\Webmaster442.Applib2.Wpf\Webmaster442.Applib2.Wpf.csproj
+    Found project &#39;E:\GIT\applib\Webmaster442.Applib2.Wpf\Webmaster442.Applib2.Wpf.csproj&#39;
+
+Parsing project files
+    Found assembly &#39;e:\GIT\applib\Webmaster442.Applib2.Common\..\bin\Release\Webmaster442.Applib2.Common.dll&#39;
+    Found assembly &#39;E:\GIT\applib\Webmaster442.Applib2.MVVM\..\bin\Release\Webmaster442.Applib2.MVVM.dll&#39;
+    Found assembly &#39;e:\GIT\applib\Webmaster442.Applib2.Wpf\..\bin\Release\Webmaster442.Applib2.Wpf.dll&#39;
+
+References to include (excluding framework assemblies):
+    None
 
 Copying XML comments files
-    X:\GIT\wpflib\bin\Debug\WPFLib.XML -&gt; X:\GIT\wpflib\Github-Wiki\Working\WPFLib.XML
+    e:\GIT\applib\Webmaster442.Applib2.Common\..\bin\Release\Webmaster442.Applib2.Common.xml -&gt; E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.Common.xml
+    E:\GIT\applib\Webmaster442.Applib2.MVVM\..\bin\Release\Webmaster442.Applib2.MVVM.xml -&gt; E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.MVVM.xml
+    e:\GIT\applib\Webmaster442.Applib2.Wpf\..\bin\Release\Webmaster442.Applib2.Wpf.xml -&gt; E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.Wpf.xml
 </buildStep>
 <buildStep step="GenerateSharedContent">
-Generating shared content files (en-US, angol (USA-beli))...
-    Last step completed in 00:00:00,0156
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00,0030
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00,0000
+    Last step completed in 00:00:00,0050
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
-A buildk‚szˇt‚s megkezdve: 2016. 07. 30. 13:18:52.
-Projekt: &quot;X:\GIT\wpflib\Github-Wiki\Working\GenerateRefInfo.proj&quot;, csom˘pont: 1 (alap‚rtelmezett c‚lok)
-A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
+[C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateRefInfo.proj]
+Build started 2018. 11. 21. 21:21:28.
+Project &quot;E:\GIT\applib\AppLib.wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 PrepareForBuild:
-  K”nyvt&#160;r l‚trehoz&#160;sa: &quot;obj\Debug\&quot;.
+  Creating directory &quot;obj\Debug\&quot;.
 GenerateRefInfo:
-  MRefBuilder (v2015.10.10.0)
-  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
-  Loaded 1 assemblies for reflection and 1 dependency assemblies.
-  Wrote information on 8 namespaces, 23 types, and 99 members
-  F&#160;jl m&#160;sol&#160;sa, forr&#160;s: &quot;reflection.org&quot;, c‚l: &quot;reflection.all&quot;.
-  XslTransform (v2015.10.10.0)
-  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  MRefBuilder (v2018.5.14.0)
+  Copyright c 2006-2018, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
+  No source code context base path specified.  Source context information is unavailable.
+  Loaded 3 assemblies for reflection and 1 dependency assemblies.
+  Wrote information on 16 namespaces, 97 types, and 453 members
+  Copying file from &quot;reflection.org&quot; to &quot;reflection.all&quot;.
+  XslTransform (v2018.5.14.0)
+  Copyright c 2006-2018, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddXamlSyntaxData.xsl&#39;.
-A projekt (&quot;X:\GIT\wpflib\Github-Wiki\Working\GenerateRefInfo.proj&quot;) l‚trehoz&#160;sa befejez‹d”tt (alap‚rtelmezett c‚lok).
-
-A buildk‚szˇt‚s sikerlt.
-
-Eltelt id‹: 00:00:01.64
-    Last step completed in 00:00:02,0247
+Done Building Project &quot;E:\GIT\applib\AppLib.wiki\Working\GenerateRefInfo.proj&quot; (default targets).
+    Last step completed in 00:00:00,9752
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - TransformManifest.proj]
-A buildk‚szˇt‚s megkezdve: 2016. 07. 30. 13:18:54.
-Projekt: &quot;X:\GIT\wpflib\Github-Wiki\Working\TransformManifest.proj&quot;, csom˘pont: 1 (alap‚rtelmezett c‚lok)
-A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
+[C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - TransformManifest.proj]
+Build started 2018. 11. 21. 21:21:29.
+Project &quot;E:\GIT\applib\AppLib.wiki\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
-  XslTransform (v2015.10.10.0)
-  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  XslTransform (v2018.5.14.0)
+  Copyright c 2006-2018, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
-  F&#160;jl m&#160;sol&#160;sa, forr&#160;s: &quot;reflection.xml&quot;, c‚l: &quot;reflection.nofilenames&quot;.
-  XslTransform (v2015.10.10.0)
-  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Copying file from &quot;reflection.xml&quot; to &quot;reflection.nofilenames&quot;.
+  XslTransform (v2018.5.14.0)
+  Copyright c 2006-2018, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
-    Unique name M_WPFLib_Extensions_DependencyObjectExtensions_FindChild__1_1 generated for M:WPFLib.Extensions.DependencyObjectExtensions.FindChild``1(System.Windows.DependencyObject,System.String)
-    Unique name M_WPFLib_Extensions_RandomExtensions_NextItemOrDefault__1_1 generated for M:WPFLib.Extensions.RandomExtensions.NextItemOrDefault``1(System.Random,System.Collections.Generic.IList{``0},System.Int32,System.Int32,``0)
-  XslTransform (v2015.10.10.0)
-  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+    Unique name M_Webmaster442_Applib_BindableBase_OnPropertyChanged_1 generated for M:Webmaster442.Applib.BindableBase.OnPropertyChanged(System.String)
+    Unique name M_Webmaster442_Applib_BitmapHelper_CreateFrozenBitmap_1 generated for M:Webmaster442.Applib.BitmapHelper.CreateFrozenBitmap(System.String)
+    Unique name M_Webmaster442_Applib_BitmapHelper_CreateFrozenBitmap_2 generated for M:Webmaster442.Applib.BitmapHelper.CreateFrozenBitmap(System.Uri)
+    Unique name M_Webmaster442_Applib_UnmanagedDllLoader_Dispose_1 generated for M:Webmaster442.Applib.UnmanagedDllLoader.Dispose(System.Boolean)
+    Unique name M_Webmaster442_Applib_UnmanagedDllLoader_Load_1 generated for M:Webmaster442.Applib.UnmanagedDllLoader.Load(System.String)
+    Unique name M_Webmaster442_Applib_ValidatableBase_OnPropertyChanged_1 generated for M:Webmaster442.Applib.ValidatableBase.OnPropertyChanged(System.String)
+    Unique name M_Webmaster442_Applib_Commands_Command_CreateCommand_1 generated for M:Webmaster442.Applib.Commands.Command.CreateCommand(System.Action,System.Func{System.Boolean})
+    Unique name M_Webmaster442_Applib_Commands_Command_CreateCommand_2 generated for M:Webmaster442.Applib.Commands.Command.CreateCommand(System.Action,System.Func{System.Boolean},Webmaster442.Applib.Commands.UpdateBindingOnExecute)
+    Unique name M_Webmaster442_Applib_Commands_Command_CreateCommand_3 generated for M:Webmaster442.Applib.Commands.Command.CreateCommand(System.Action,Webmaster442.Applib.Commands.UpdateBindingOnExecute)
+    Unique name M_Webmaster442_Applib_Commands_Command_CreateCommand__1_1 generated for M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},System.Func{System.Boolean})
+    Unique name M_Webmaster442_Applib_Commands_Command_CreateCommand__1_2 generated for M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},System.Func{System.Boolean},Webmaster442.Applib.Commands.UpdateBindingOnExecute)
+    Unique name M_Webmaster442_Applib_Commands_Command_CreateCommand__1_3 generated for M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},System.Predicate{``0})
+    Unique name M_Webmaster442_Applib_Commands_Command_CreateCommand__1_4 generated for M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},System.Predicate{``0},Webmaster442.Applib.Commands.UpdateBindingOnExecute)
+    Unique name M_Webmaster442_Applib_Commands_Command_CreateCommand__1_5 generated for M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},Webmaster442.Applib.Commands.UpdateBindingOnExecute)
+    Unique name M_Webmaster442_Applib_Commands_DelegateCommand__ctor_1 generated for M:Webmaster442.Applib.Commands.DelegateCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object})
+    Unique name M_Webmaster442_Applib_Commands_DelegateCommand__ctor_2 generated for M:Webmaster442.Applib.Commands.DelegateCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object},Webmaster442.Applib.Commands.UpdateBindingOnExecute)
+    Unique name M_Webmaster442_Applib_Commands_DelegateCommand_1__ctor_1 generated for M:Webmaster442.Applib.Commands.DelegateCommand`1.#ctor(System.Action{`0},System.Predicate{`0})
+    Unique name M_Webmaster442_Applib_Commands_DelegateCommand_1__ctor_2 generated for M:Webmaster442.Applib.Commands.DelegateCommand`1.#ctor(System.Action{`0},System.Predicate{`0},Webmaster442.Applib.Commands.UpdateBindingOnExecute)
+    Unique name M_Webmaster442_Applib_Extensions_DependencyObjectExtensions_FindChild__1_1 generated for M:Webmaster442.Applib.Extensions.DependencyObjectExtensions.FindChild``1(System.Windows.DependencyObject,System.String)
+    Unique name M_Webmaster442_Applib_Extensions_RandomExtensions_NextItemOrDefault__1_1 generated for M:Webmaster442.Applib.Extensions.RandomExtensions.NextItemOrDefault``1(System.Random,System.Collections.Generic.IList{``0},System.Int32,System.Int32,``0)
+    Unique name M_Webmaster442_Applib_Extensions_StringExtensions_ToTitleCase_1 generated for M:Webmaster442.Applib.Extensions.StringExtensions.ToTitleCase(System.String,System.Globalization.CultureInfo)
+    Unique name M_Webmaster442_Applib_MessageHandler_Messenger_SendMessage_1 generated for M:Webmaster442.Applib.MessageHandler.Messenger.SendMessage(System.Object)
+    Unique name M_Webmaster442_Applib_MessageHandler_Messenger_SendMessage_2 generated for M:Webmaster442.Applib.MessageHandler.Messenger.SendMessage(System.Type,System.Guid,System.Object)
+    Unique name M_Webmaster442_Applib_MessageHandler_Messenger_SendMessage_3 generated for M:Webmaster442.Applib.MessageHandler.Messenger.SendMessage(System.Type,System.Object)
+    Unique name M_Webmaster442_Applib_Shaders_Transition_TransitionSlideIn__ctor_1 generated for M:Webmaster442.Applib.Shaders.Transition.TransitionSlideIn.#ctor(Webmaster442.Applib.Shaders.Transition.TransitionSlideIn.SlideDirection)
+  XslTransform (v2018.5.14.0)
+  Copyright c 2006-2018, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
-A projekt (&quot;X:\GIT\wpflib\Github-Wiki\Working\TransformManifest.proj&quot;) l‚trehoz&#160;sa befejez‹d”tt (alap‚rtelmezett c‚lok).
-
-A buildk‚szˇt‚s sikerlt.
-
-Eltelt id‹: 00:00:01.17
-    Last step completed in 00:00:01,5323
+Done Building Project &quot;E:\GIT\applib\AppLib.wiki\Working\TransformManifest.proj&quot; (default targets).
+    Last step completed in 00:00:00,7530
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00,0000
+    Last step completed in 00:00:00,0227
+</buildStep>
+<buildStep step="GenerateInheritedDocumentation">
+Generating inherited documentation...
+[C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateInheritedDocs.proj]
+Sandcastle Help File Builder and Tools, version 2018.5.14.0
+Copyright c 2006-2018, Eric Woodruff, All Rights Reserved
+E-Mail: Eric@EWoodruff.us
+
+Reflection information will be retrieved from &#39;reflection.xml&#39;
+Inherited documentation will be written to &#39;_InheritedDocs_.xml&#39;
+Indexing C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7\*.xml
+Indexing E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.Common.xml
+Indexing E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.MVVM.xml
+Indexing E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.Wpf.xml
+Indexed 158278 members in 129 file(s).  3 file(s) to scan for &lt;inheritdoc /&gt; tags.
+Merging inherited documentation...
+
+
+Documentation merged successfully
+    Last step completed in 00:00:01,1052
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -96,132 +144,185 @@ No additional content to copy
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
-    Last step completed in 00:00:00,0000
+    Last step completed in 00:00:00,0010
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
-A buildk‚szˇt‚s megkezdve: 2016. 07. 30. 13:18:56.
-Projekt: &quot;X:\GIT\wpflib\Github-Wiki\Working\GenerateIntermediateTOC.proj&quot;, csom˘pont: 1 (alap‚rtelmezett c‚lok)
-A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
+[C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateIntermediateTOC.proj]
+Build started 2018. 11. 21. 21:21:31.
+Project &quot;E:\GIT\applib\AppLib.wiki\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
-  XslTransform (v2015.10.10.0)
-  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  XslTransform (v2018.5.14.0)
+  Copyright c 2006-2018, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
-A projekt (&quot;X:\GIT\wpflib\Github-Wiki\Working\GenerateIntermediateTOC.proj&quot;) l‚trehoz&#160;sa befejez‹d”tt (alap‚rtelmezett c‚lok).
-
-A buildk‚szˇt‚s sikerlt.
-
-Eltelt id‹: 00:00:00.73
+Done Building Project &quot;E:\GIT\applib\AppLib.wiki\Working\GenerateIntermediateTOC.proj&quot; (default targets).
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:01,1019
+    Last step completed in 00:00:00,2095
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00,1159
+    Last step completed in 00:00:00,1611
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
-X:\GIT\wpflib\Github-Wiki\Working\sandcastle.config
-    Last step completed in 00:00:00,0000
+E:\GIT\applib\AppLib.wiki\Working\sandcastle.config
+  Updating reference topic configurations.
+  No conceptual content.  Removing conceptual content components.
+    Last step completed in 00:00:00,0040
 </buildStep>
-<buildStep step="BuildReferenceTopics">
-Building reference help topics...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - BuildReferenceTopics.proj]
-A buildk‚szˇt‚s megkezdve: 2016. 07. 30. 13:18:57.
-Projekt: &quot;X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj&quot;, csom˘pont: 1 (alap‚rtelmezett c‚lok)
-A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
-BuildReferenceTopics:
-  BuildAssembler (v2015.10.10.0)
-  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+<buildStep step="BuildTopics">
+Building help topics...
+[C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - BuildTopics.proj]
+Build started 2018. 11. 21. 21:21:32.
+Project &quot;E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj&quot; on node 1 (default targets).
+BuildTopics:
+  BuildAssembler (v2018.5.14.0)
+  Copyright c 2006-2018, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
   Loading configuration...
-BuildAssembler : warning : CopyFromIndexComponent: Entries for the key &#39;N:XamlGeneratedNamespace&#39; occur in both &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework\XamlGeneratedNamespace.xml&#39; and &#39;X:\GIT\wpflib\Github-Wiki\Working\reflection.xml&#39;. The last entry will be used. [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : CopyFromIndexComponent: Entries for the key &#39;T:XamlGeneratedNamespace.GeneratedInternalTypeHelper&#39; occur in both &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework\XamlGeneratedNamespace.xml&#39; and &#39;X:\GIT\wpflib\Github-Wiki\Working\reflection.xml&#39;. The last entry will be used. [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : CopyFromIndexComponent: Entries for the key &#39;M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.#ctor&#39; occur in both &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework\XamlGeneratedNamespace.xml&#39; and &#39;X:\GIT\wpflib\Github-Wiki\Working\reflection.xml&#39;. The last entry will be used. [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
   Processing topics...
-BuildAssembler : warning : ShowMissingComponent: [P:WPFLib.Attached.Kinetic.Friction] Missing &lt;summary&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.GetFriction(System.Windows.DependencyObject)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.GetFriction(System.Windows.DependencyObject)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.GetHandleKineticScrolling(System.Windows.DependencyObject)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.GetHandleKineticScrolling(System.Windows.DependencyObject)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [P:WPFLib.Attached.Kinetic.HandleKineticScrolling] Missing &lt;summary&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.SetFriction(System.Windows.DependencyObject,System.Double)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.SetFriction(System.Windows.DependencyObject,System.Double)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.SetHandleKineticScrolling(System.Windows.DependencyObject,System.Boolean)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Attached.Kinetic.SetHandleKineticScrolling(System.Windows.DependencyObject,System.Boolean)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [P:WPFLib.Attached.ListBoxSelector.Enabled] Missing &lt;summary&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Controls.EditableSlider.SetValue(System.Double)] Missing &lt;param name=&quot;val&quot;/&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Dialogs.ErrorDialog.Show(System.Exception)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Extensions.DoubleExtensions.EqualsWithTolerance(System.Double,System.Double,System.Double)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Extensions.RandomExtensions.NextDate(System.Random,System.Nullable{System.DateTime},System.Nullable{System.DateTime})] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Extensions.RandomExtensions.NextDateTime(System.Random,System.Nullable{System.DateTime},System.Nullable{System.DateTime})] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:WPFLib.Extensions.RandomExtensions.NextLong(System.Random,System.Int64,System.Int64)] Missing &lt;returns&gt; documentation [X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj]
-  Processed 172 topic(s)
-  20 warning(s)
-  CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 11 of 15.
-  CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
-A projekt (&quot;X:\GIT\wpflib\Github-Wiki\Working\BuildReferenceTopics.proj&quot;) l‚trehoz&#160;sa befejez‹d”tt (alap‚rtelmezett c‚lok).
-
-A buildk‚szˇt‚s sikerlt.
-
-Eltelt id‹: 00:00:15.37
-    Last step completed in 00:00:15,9443
+BuildAssembler : warning : ShowMissingComponent: [T:Webmaster442.Applib.ICloseableView`1] Missing &lt;typeparam name=&quot;Model&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Webmaster442.Applib.IView`1] Missing &lt;typeparam name=&quot;Model&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.ValidatableBase.ValidateAsync] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.GetAutoCompleteIndicator(System.Windows.DependencyObject)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.GetAutoCompleteIndicator(System.Windows.DependencyObject)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.GetAutoCompleteItemsSource(System.Windows.DependencyObject)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.GetAutoCompleteItemsSource(System.Windows.DependencyObject)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.GetAutoCompleteStringComparison(System.Windows.DependencyObject)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.GetAutoCompleteStringComparison(System.Windows.DependencyObject)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.SetAutoCompleteIndicator(System.Windows.DependencyObject,System.String)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.SetAutoCompleteIndicator(System.Windows.DependencyObject,System.String)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.SetAutoCompleteItemsSource(System.Windows.DependencyObject,System.Collections.Generic.IEnumerable{System.String})] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.SetAutoCompleteItemsSource(System.Windows.DependencyObject,System.Collections.Generic.IEnumerable{System.String})] Missing &lt;param name=&quot;value&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.SetAutoCompleteStringComparison(System.Windows.DependencyObject,System.StringComparison)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Behaviors.AutoCompleteBehavior.SetAutoCompleteStringComparison(System.Windows.DependencyObject,System.StringComparison)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0})] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},System.Func{System.Boolean})] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},System.Func{System.Boolean},Webmaster442.Applib.Commands.UpdateBindingOnExecute)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},System.Predicate{``0})] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},System.Predicate{``0},Webmaster442.Applib.Commands.UpdateBindingOnExecute)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Commands.Command.CreateCommand``1(System.Action{``0},Webmaster442.Applib.Commands.UpdateBindingOnExecute)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Webmaster442.Applib.Commands.DelegateCommand`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Commands.DelegateCommand`1.#ctor(System.Action{`0},System.Predicate{`0},Webmaster442.Applib.Commands.UpdateBindingOnExecute)] Missing &lt;param name=&quot;state&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Controls.EditableSlider.SetValue(System.Double)] Missing &lt;param name=&quot;val&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Webmaster442.Applib.Converters.ConverterBase`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.DateTimeExtensions.ToReadableTime(System.DateTime)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.DateTimeExtensions.ToReadableTime(System.DateTime)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.DictionaryExtensions.GetValueOrFallback``2(System.Collections.Generic.Dictionary{``0,``1},``0,``1)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.DoubleExtensions.EqualsWithTolerance(System.Double,System.Double,System.Double)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.DoubleExtensions.Map(System.Double,System.Double,System.Double,System.Double,System.Double)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.FloatExtensions.EqualsWithTolerance(System.Single,System.Single,System.Single)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.FloatExtensions.Map(System.Single,System.Single,System.Single,System.Single,System.Single)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.RandomExtensions.NextDate(System.Random,System.Nullable{System.DateTime},System.Nullable{System.DateTime})] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.RandomExtensions.NextDateTime(System.Random,System.Nullable{System.DateTime},System.Nullable{System.DateTime})] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Extensions.RandomExtensions.NextLong(System.Random,System.Int64,System.Int64)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.CanResolve``1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.CanResolve``1] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.Register``1(System.Func{``0})] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.Register``1(System.Func{``0})] Missing &lt;param name=&quot;getter&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.RegisterCallingConstructor``2(System.Reflection.ConstructorInfo)] Missing &lt;typeparam name=&quot;TPublic&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.RegisterCallingConstructor``2(System.Reflection.ConstructorInfo)] Missing &lt;typeparam name=&quot;TImplementation&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.RegisterCallingConstructor``2(System.Reflection.ConstructorInfo)] Missing &lt;param name=&quot;constructor&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.Resolve``1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.Resolve``1] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.Unregister``1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IIocContainer.Unregister``1] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.CanResolve``1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.CanResolve``1] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.GetGetter``1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.GetGetter``1] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.Register``1(System.Func{``0})] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.Register``1(System.Func{``0})] Missing &lt;param name=&quot;getter&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.RegisterCallingConstructor``2(System.Reflection.ConstructorInfo)] Missing &lt;typeparam name=&quot;TPublic&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.RegisterCallingConstructor``2(System.Reflection.ConstructorInfo)] Missing &lt;typeparam name=&quot;TImplementation&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.RegisterCallingConstructor``2(System.Reflection.ConstructorInfo)] Missing &lt;param name=&quot;constructor&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.Resolve``1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.Resolve``1] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.TryGetGetter``1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.TryGetGetter``1] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.Unregister``1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.IoC.IoCContainer.Unregister``1] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.MessageHandler.Messenger.SendMessage(System.Type,System.Guid,System.Object)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.MessageHandler.Messenger.SendMessage(System.Type,System.Guid,System.Object)] Missing &lt;param name=&quot;target&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.MessageHandler.Messenger.SendMessage(System.Type,System.Guid,System.Object)] Missing &lt;param name=&quot;id&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.MessageHandler.Messenger.SendMessage(System.Type,System.Guid,System.Object)] Missing &lt;param name=&quot;message&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.RadialPanel.ArrangeOverride(System.Windows.Size)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.RadialPanel.ArrangeOverride(System.Windows.Size)] Missing &lt;param name=&quot;finalSize&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.RadialPanel.MeasureOverride(System.Windows.Size)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.RadialPanel.MeasureOverride(System.Windows.Size)] Missing &lt;param name=&quot;availableSize&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.VirtualizingTilePanel.OnItemsChanged(System.Object,System.Windows.Controls.Primitives.ItemsChangedEventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.VirtualizingTilePanel.OnItemsChanged(System.Object,System.Windows.Controls.Primitives.ItemsChangedEventArgs)] Missing &lt;param name=&quot;args&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.WeightedPanel.ArrangeOverride(System.Windows.Size)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.WeightedPanel.ArrangeOverride(System.Windows.Size)] Missing &lt;param name=&quot;finalSize&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.WeightedPanel.MeasureOverride(System.Windows.Size)] Missing &lt;returns&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.WeightedPanel.MeasureOverride(System.Windows.Size)] Missing &lt;param name=&quot;availableSize&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.WeightedPanel.SetWeight(System.Windows.DependencyObject,System.Double)] Missing &lt;param name=&quot;depObj&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Panels.WeightedPanel.SetWeight(System.Windows.DependencyObject,System.Double)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Shaders.Transition.Transition.#ctor(System.Uri)] Missing &lt;param name=&quot;source&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Shapes.Arc.OnRender(System.Windows.Media.DrawingContext)] Missing &lt;param name=&quot;drawingContext&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Shapes.Arc.UpdateArc(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Shapes.Arc.UpdateArc(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
+  Processed 741 topic(s)
+  81 warning(s)
+  CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 15 of 15.
+  CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 4 of 30.
+Done Building Project &quot;E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj&quot; (default targets).
+    Last step completed in 00:00:11,0092
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00,0000
+    Last step completed in 00:00:00,0030
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertCaution.png -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\AlertCaution.png
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertNote.png -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\AlertNote.png
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\AlertSecurity.png
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CFW.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\CFW.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CodeExample.png -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\CodeExample.png
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privclass.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privclass.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privdelegate.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privdelegate.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privenumeration.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privenumeration.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privevent.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privevent.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privextension.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privextension.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privfield.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privfield.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privinterface.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privinterface.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privmethod.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privmethod.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privproperty.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privproperty.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privstructure.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\privstructure.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protclass.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protclass.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protdelegate.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protdelegate.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protenumeration.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protenumeration.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protevent.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protevent.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protextension.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protextension.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protfield.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protfield.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protinterface.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protinterface.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protmethod.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protmethod.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protoperator.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protoperator.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protproperty.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protproperty.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protstructure.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\protstructure.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubclass.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubclass.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubdelegate.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubenumeration.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubevent.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubevent.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubextension.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubextension.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubfield.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubfield.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubinterface.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubinterface.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubmethod.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubmethod.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\puboperator.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\puboperator.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubproperty.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubproperty.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubstructure.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\pubstructure.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\slMobile.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\slMobile.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\static.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\media\xna.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; X:\GIT\wpflib\Github-Wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00,0688
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertCaution.png -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\AlertCaution.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertNote.png -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\AlertNote.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\AlertSecurity.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CFW.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\CFW.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CodeExample.png -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\CodeExample.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privclass.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privdelegate.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privenumeration.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privevent.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privextension.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privfield.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privinterface.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privmethod.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privproperty.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privstructure.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\privstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protclass.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protdelegate.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protenumeration.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protevent.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protextension.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protfield.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protinterface.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protmethod.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protoperator.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protoperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protproperty.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protstructure.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\protstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubclass.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubevent.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubextension.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubfield.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubinterface.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubmethod.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\puboperator.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\puboperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubproperty.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubstructure.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\pubstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\slMobile.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\slMobile.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\static.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\xna.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\_Footer.md
+    Last step completed in 00:00:00,1482
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00,0000
+    Last step completed in 00:00:00,0010
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
@@ -229,20 +330,21 @@ Executing informational Generate Help Project build step for plug-ins (not used 
 </buildStep>
 <buildStep step="CompilingHelpFile">
 Generating markdown content...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateMarkdownContent.proj]
-A projektf&#160;jl a k”vetkez‹t tartalmazza: ToolsVersion=&quot;12.0&quot;. Lehet, hogy ez az eszk”zk‚szlet ismeretlen vagy hi&#160;nyzik (ebben az esetben az MSBuild megfelel‹ verzi˘j&#160;nak telepˇt‚s‚vel megoldhatja a probl‚m&#160;t), vagy a h&#160;zirend miatt a build egy adott ToolsVersion verzi˘t k‚nytelen haszn&#160;lni. A program Łgy kezeli a projektet, mintha ToolsVersion=&quot;4.0&quot; be&#160;llˇt&#160;sŁ lenne. Tov&#160;bbi inform&#160;ci˘k‚rt l&#160;sd: http://go.microsoft.com/fwlink/?LinkId=291333.
-  Finished generating 172 topics
+[C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateMarkdownContent.proj]
+  500 topics generated
+  Finished generating 741 topics
   Copying content to output folder...
-  Finished copying 215 files
-    Last step completed in 00:00:01,2709
+  Copied 500 files
+  Finished copying 784 files
+    Last step completed in 00:00:08,2475
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00,1156
+    Last step completed in 00:00:00,2912
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 2016. 07. 30. 13:19:14.  Total time: 00:00:22,8897
+Build completed successfully at 2018. 11. 21. 21:21:51.  Total time: 00:00:23,7362
 
 </buildStep>
 </shfbBuild>
