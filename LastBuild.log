@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2018.5.14.0" projectFile="E:\GIT\applib\Documentation\Documentation.shfbproj" started="2018. 11. 21. 21:21:27">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2018.5.14.0" projectFile="E:\GIT\applib\Documentation\Documentation.shfbproj" started="2018. 11. 21. 21:25:38">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -9,6 +9,9 @@ Locating components in the following folder(s):
     C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
 Using framework reflection data for &#39;.NET Framework 4.7&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
 Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
+</buildStep>
+<buildStep step="ClearWorkFolder">
+Clearing working folder...
 -------------------------------
 Clearing any prior web/markdown output...
     Ignoring read-only/hidden file E:\GIT\applib\AppLib.wiki\.git
@@ -37,16 +40,16 @@ Copying XML comments files
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00,0030
+    Last step completed in 00:00:00,0024
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00,0050
+    Last step completed in 00:00:00,0020
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateRefInfo.proj]
-Build started 2018. 11. 21. 21:21:28.
+Build started 2018. 11. 21. 21:25:39.
 Project &quot;E:\GIT\applib\AppLib.wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 PrepareForBuild:
   Creating directory &quot;obj\Debug\&quot;.
@@ -56,7 +59,7 @@ GenerateRefInfo:
   Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
   No source code context base path specified.  Source context information is unavailable.
   Loaded 3 assemblies for reflection and 1 dependency assemblies.
-  Wrote information on 16 namespaces, 97 types, and 453 members
+  Wrote information on 15 namespaces, 97 types, and 453 members
   Copying file from &quot;reflection.org&quot; to &quot;reflection.all&quot;.
   XslTransform (v2018.5.14.0)
   Copyright c 2006-2018, Microsoft Corporation, All Rights Reserved.
@@ -64,12 +67,12 @@ GenerateRefInfo:
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddXamlSyntaxData.xsl&#39;.
 Done Building Project &quot;E:\GIT\applib\AppLib.wiki\Working\GenerateRefInfo.proj&quot; (default targets).
-    Last step completed in 00:00:00,9752
+    Last step completed in 00:00:01,0556
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - TransformManifest.proj]
-Build started 2018. 11. 21. 21:21:29.
+Build started 2018. 11. 21. 21:25:40.
 Project &quot;E:\GIT\applib\AppLib.wiki\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
   XslTransform (v2018.5.14.0)
@@ -111,11 +114,11 @@ TransformManifest:
   Portions Copyright c 2006-2018, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
 Done Building Project &quot;E:\GIT\applib\AppLib.wiki\Working\TransformManifest.proj&quot; (default targets).
-    Last step completed in 00:00:00,7530
+    Last step completed in 00:00:00,7871
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00,0227
+    Last step completed in 00:00:00,0279
 </buildStep>
 <buildStep step="GenerateInheritedDocumentation">
 Generating inherited documentation...
@@ -130,12 +133,12 @@ Indexing C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFra
 Indexing E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.Common.xml
 Indexing E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.MVVM.xml
 Indexing E:\GIT\applib\AppLib.wiki\Working\Webmaster442.Applib2.Wpf.xml
-Indexed 158278 members in 129 file(s).  3 file(s) to scan for &lt;inheritdoc /&gt; tags.
+Indexed 158277 members in 129 file(s).  3 file(s) to scan for &lt;inheritdoc /&gt; tags.
 Merging inherited documentation...
 
 
 Documentation merged successfully
-    Last step completed in 00:00:01,1052
+    Last step completed in 00:00:01,1639
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -144,12 +147,12 @@ No additional content to copy
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
-    Last step completed in 00:00:00,0010
+    Last step completed in 00:00:00,0000
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 2018. 11. 21. 21:21:31.
+Build started 2018. 11. 21. 21:25:42.
 Project &quot;E:\GIT\applib\AppLib.wiki\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
   XslTransform (v2018.5.14.0)
@@ -158,24 +161,24 @@ GenerateIntermediateTOC:
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
 Done Building Project &quot;E:\GIT\applib\AppLib.wiki\Working\GenerateIntermediateTOC.proj&quot; (default targets).
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00,2095
+    Last step completed in 00:00:00,2448
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00,1611
+    Last step completed in 00:00:00,1646
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
 E:\GIT\applib\AppLib.wiki\Working\sandcastle.config
   Updating reference topic configurations.
   No conceptual content.  Removing conceptual content components.
-    Last step completed in 00:00:00,0040
+    Last step completed in 00:00:00,0020
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - BuildTopics.proj]
-Build started 2018. 11. 21. 21:21:32.
+Build started 2018. 11. 21. 21:25:42.
 Project &quot;E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj&quot; on node 1 (default targets).
 BuildTopics:
   BuildAssembler (v2018.5.14.0)
@@ -264,16 +267,16 @@ BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Shaders.
 BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Shapes.Arc.OnRender(System.Windows.Media.DrawingContext)] Missing &lt;param name=&quot;drawingContext&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Shapes.Arc.UpdateArc(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)] Missing &lt;param name=&quot;d&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Webmaster442.Applib.Shapes.Arc.UpdateArc(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation [E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj]
-  Processed 741 topic(s)
+  Processed 740 topic(s)
   81 warning(s)
   CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 15 of 15.
   CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 4 of 30.
 Done Building Project &quot;E:\GIT\applib\AppLib.wiki\Working\BuildTopics.proj&quot; (default targets).
-    Last step completed in 00:00:11,0092
+    Last step completed in 00:00:11,7721
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00,0030
+    Last step completed in 00:00:00,0040
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -318,11 +321,11 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; E:\GIT\applib\AppLib.wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00,1482
+    Last step completed in 00:00:00,2276
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00,0010
+    Last step completed in 00:00:00,0000
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
@@ -332,19 +335,19 @@ Executing informational Generate Help Project build step for plug-ins (not used 
 Generating markdown content...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateMarkdownContent.proj]
   500 topics generated
-  Finished generating 741 topics
+  Finished generating 740 topics
   Copying content to output folder...
   Copied 500 files
-  Finished copying 784 files
-    Last step completed in 00:00:08,2475
+  Finished copying 783 files
+    Last step completed in 00:00:09,1783
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00,2912
+    Last step completed in 00:00:00,2897
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 2018. 11. 21. 21:21:51.  Total time: 00:00:23,7362
+Build completed successfully at 2018. 11. 21. 21:26:04.  Total time: 00:00:25,7274
 
 </buildStep>
 </shfbBuild>

@@ -3,7 +3,7 @@
 
 Converts this instance to text
 
-**Namespace:**&nbsp;<a href="N_AppLib_WPF">AppLib.WPF</a><br />**Assembly:**&nbsp;Webmaster442.Applib2.Wpf (in Webmaster442.Applib2.Wpf.dll) Version: 2.0.0.0 (2.0.0.0)
+**Namespace:**&nbsp;<a href="N_Webmaster442_Applib">Webmaster442.Applib</a><br />**Assembly:**&nbsp;Webmaster442.Applib2.Wpf (in Webmaster442.Applib2.Wpf.dll) Version: 2.0.0.0 (2.0.0.0)
 
 ## Syntax
 
@@ -20,4 +20,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank
 
 
 #### Reference
-<a href="T_AppLib_WPF_Display">Display Class</a><br /><a href="N_AppLib_WPF">AppLib.WPF Namespace</a><br />
+<a href="T_Webmaster442_Applib_Display">Display Class</a><br /><a href="N_Webmaster442_Applib">Webmaster442.Applib Namespace</a><br />
